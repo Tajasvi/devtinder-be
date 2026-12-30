@@ -1,4 +1,4 @@
-# DevTinder backend
+# DevTinder backend (devtinder-be)
 
 Use Node.js 18.11 or newer. Install dependencies with `npm install`, copy
 `.env.example` to `.env`, and set `DB_CONNECTION_SECRET` to a MongoDB
